@@ -8,7 +8,10 @@ export function computeGrade(stats, result) {
   const score = stats.totalDamage + stats.wordsCast * 5 + stats.bestDamage * 2;
   if (score >= 700) return 'S';
   if (score >= 520) return 'A';
-  if (score >= 380) return 'B';
+  // B starts at 300, not 380: a full-campaign win must never grade below B.
+  // The leanest possible win (12 words, one per encounter) scores ~355 —
+  // efficient play was punished with a C for beating all three acts.
+  if (score >= 300) return 'B';
   return 'C';
 }
 
