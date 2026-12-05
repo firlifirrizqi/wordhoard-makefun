@@ -1,0 +1,28 @@
+/* WORDHOARD — page chrome around the canvas. The game itself is canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #241c12;
+  color: #f3e9d2;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+  text-align: center;
+}
+#game {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #f3e9d2;
+  border: 3px solid #c9a227;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#note {
+  font-size: 14px;
+  color: #cbbd97;
+  margin: 10px 0 0;
+}
